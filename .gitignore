@@ -24,3 +24,10 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# Python
+python/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
